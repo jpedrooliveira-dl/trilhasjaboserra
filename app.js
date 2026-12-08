@@ -197,8 +197,6 @@ async function obterDataUltimoCommit() {
     return null; // quem chamou usa a data de hoje como fallback
   }
 }
-  //teste
-  console.log(GITHUB_COMMITS_URL)
 
 function formatarDataExtenso(data) {
   const valor = data instanceof Date ? data : new Date(data);
