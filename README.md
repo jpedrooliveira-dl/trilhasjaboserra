@@ -2,6 +2,10 @@
 
 > Descubra as trilhas da Serra do Cipó, em Jaboticatubas (MG): dificuldade, distância, tempo e avaliação.
 
+<p align="center">
+  <img src="img/logo_trilhas_jabo-serra.jpeg" alt="Trilhas de Jabo Serra" width="200">
+</p>
+
 ## Sobre o projeto
 
 O Trilhas de Jabo Serra é um site para descobrir as trilhas da Serra do Cipó, em Jaboticatubas (MG) e Santana do Riacho (MG). A página apresenta a lista de trilhas com dificuldade, distância, tempo estimado e avaliação, servida por uma API local em Node.js.
