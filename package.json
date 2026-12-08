@@ -1,0 +1,13 @@
+{
+  "name": "trilhas-serra-do-cipo",
+  "version": "1.0.0",
+  "description": "API simples para listar e gerenciar trilhas da Serra do Cipó",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "express": "^4.21.2"
+  }
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trilhas da Serra do Cipó</title>
+  <meta name="description" content="Conheça as trilhas da Serra do Cipó: dificuldade, distância, tempo estimado e avaliação.">
+  <link rel="icon" type="image/png" href="img/logo_trilhas_jabo-serra_sem_fundo2.png?v=2">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo__conteudo">
+      <div class="topo__texto">
+        <p class="marca__sobre">Jaboticatubas · Minas Gerais</p>
+        <h1 class="marca__titulo">Trilhas da Serra <br>do Cipó <span class="regiao">e região</span></h1>
+        <p class="topo__frase">Caminhos entre campos rupestres, cursos d’água e a mata mineira.</p>
+      </div>
+      <p class="topo__nota"><span class="topo__linha" aria-hidden="true"></span>Escolha seu próximo caminho</p>
+    </div>
+  </header>
+
+  <main class="container principal">
+    <section aria-labelledby="titulo-trilhas">
+      <div class="secao__cabecalho">
+        <div>
+          <p class="secao__sobre">Explore a região</p>
+          <h2 id="titulo-trilhas">Trilhas disponíveis</h2>
+        </div>
+        <p id="contagem-trilhas" class="secao__contagem" aria-live="polite"></p>
+      </div>
+
+      <!-- Estado de carregamento -->
+      <p id="estado-carregando" class="estado estado--carregando" role="status">Buscando as trilhas disponíveis…</p>
+
+      <!-- Estado de erro -->
+      <div id="estado-erro" class="estado estado--erro" role="alert" hidden>
+        <p class="estado__titulo">Não foi possível carregar as trilhas.</p>
+        <p class="estado__dica">Confira sua conexão e tente novamente. Se o problema continuar, confirme se o servidor está ativo.</p>
+        <button id="botao-tentar" class="botao" type="button">Tentar de novo</button>
+      </div>
+
+      <!-- Lista de trilhas -->
+      <ul id="lista-trilhas" class="trilhas" aria-label="Lista de trilhas"></ul>
+
+      <!-- Estado vazio -->
+      <div id="estado-vazio" class="estado estado--vazio" role="status" hidden>
+        <p class="estado__titulo">Nenhuma trilha cadastrada por enquanto.</p>
+        <p class="estado__dica">Quando novas trilhas forem adicionadas, elas aparecerão aqui.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <img src="img/LOGO.png" alt="Logo">
+      <div class="footer-info">
+        <p>Trilhas Jabo Serra · Projeto local</p>
+        <p>Confira sempre as condições do parque antes de sair.</p>
+      </div>
+    </div>
+    <div class="footer-contato">
+      <p>&copy; <span id="ano-atual"></span> - João Pedro. Desenvolvido com dedicação e ☕</p>
+      <p>Contatos: joaopedroo.dev@protonmail.com</p>
+    </div>
+    <div class="upgrade">
+      <p>Última atualização em <span class="date-atualizacao"></span></p>
+      <p class="versao">Versão 0.1.0</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
