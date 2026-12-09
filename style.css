@@ -329,8 +329,14 @@ body {
   .topo__conteudo { min-height: 0; padding-block: 2.6rem 2.4rem; }
   .topo__nota { display: none; }
   .topo::before {
-    background-position: center, right -1.5rem center;
-    background-size: cover, auto 68%;
+    background-position: center, right 1rem center;
+    background-size: cover, auto 62%;
+  }
+  .regiao {
+    display: block;
+    margin-top: 0.3rem;
+    font-size: 1.15rem;
+    line-height: 1.25;
   }
   .principal { padding-block: 2.4rem 3rem; }
   .trilhas { grid-template-columns: 1fr; gap: 0.8rem; }
@@ -343,8 +349,8 @@ body {
   .marca__titulo { font-size: clamp(2.55rem, 13vw, 3.5rem); }
   .topo__frase { max-width: 32ch; font-size: 1rem; }
   .topo::before {
-    background-position: center, right -2.5rem center;
-    background-size: cover, auto 56%;
+    background-position: center, right 0.75rem center;
+    background-size: cover, auto 52%;
   }
   .secao__cabecalho { align-items: flex-start; flex-direction: column; gap: 0.45rem; }
   .trilha__topo { flex-direction: column; gap: 0.6rem; }
